@@ -1,0 +1,106 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1{
+    color: cyan;
+    font-size: 40px;
+}
+
+p{
+    font-size: 20px;
+}
+
+ul{
+    list-style-type: none;
+}
+h3{
+    color: cyan;
+    margin-top: 25px;
+}
+
+p{
+    width: 80%;
+    margin: auto;
+    line-height: 1.6;
+}
+h2{
+    color: yellow;
+    margin-top: 40px;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+h2{
+    color: yellow;
+    margin-top: 40px;
+}
+
+li{
+    margin: 10px;
+    font-size: 20px;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+section{
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+button{
+    background-color: cyan;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: yellow;
+}
+@media(max-width:768px){
+
+body{
+    font-size: 16px;
+}
+
+nav a{
+    display:block;
+    margin:10px;
+}
+
+.profile{
+    width:150px;
+}
+
+}
+html{
+    scroll-behavior: smooth;
+}
+nav{
+    background-color: cyan;
+    padding: 15px;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: red;
+}
+alert("Welcome to Teja Maram Portfolio Website");
